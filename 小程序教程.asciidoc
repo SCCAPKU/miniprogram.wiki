@@ -4,15 +4,15 @@
 
 ## 注册小程序账号
 
-主页：https://mp.weixin.qq.com/cgi-bin/wx?token=&lang=zh_CN
+主页： https://mp.weixin.qq.com/cgi-bin/wx?token=&lang=zh_CN
 
-注册页：https://mp.weixin.qq.com/wxopen/waregister?action=step1
+注册页： https://mp.weixin.qq.com/wxopen/waregister?action=step1
 
 需要身份信息，每人可以注册 5 个小程序。
 
 ## 下载小程序开发工具
 
-下载后安装：https://developers.weixin.qq.com/miniprogram/dev/devtools/download.html
+下载后安装： https://developers.weixin.qq.com/miniprogram/dev/devtools/download.html
 
 ## 安装 python3
 
@@ -26,7 +26,7 @@ clone 或下载：https://github.com/SCCAPKU/miniprogram
 
 https://www.aliyun.com/product/oss?spm=5176.10695662.1112155.2.188e5ad3nmYcYt
 
-可以考虑购买 40GB /月 9 元/年 的版本。如果能找到其它免费的图床更好
+可以考虑购买 40GB /月 9 元/年 的版本。如果能找到其它免费的图床更好。
 
 ## 运行小程序
 
