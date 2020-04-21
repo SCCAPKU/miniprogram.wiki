@@ -1,1 +1,53 @@
+# 小程序教程
+
+[toc]
+
 小程序使用教程，希望每一个人看了以后都能学会使用小程序。
+
+## 准备工作
+
+### 注册小程序账号
+
+主页：https://mp.weixin.qq.com/cgi-bin/wx?token=&lang=zh_CN
+
+注册页：https://mp.weixin.qq.com/wxopen/waregister?action=step1
+
+需要身份信息，每人可以注册 5 个小程序。
+
+### 下载小程序开发工具
+
+下载后安装：https://developers.weixin.qq.com/miniprogram/dev/devtools/download.html
+
+### 安装 python3
+
+下载后安装：https://www.python.org/downloads/
+
+### 下载模版
+
+clone 或下载：https://github.com/SCCAPKU/miniprogram
+
+### 购买阿里云
+
+https://www.aliyun.com/product/oss?spm=5176.10695662.1112155.2.188e5ad3nmYcYt
+
+可以考虑购买 40GB /月 9 元/年 的版本。如果能找到其它免费的图床更好
+
+## 运行小程序
+
+### 用开发者工具打开
+
+### 修改信息
+
+一些信息需要修改，才能符合不同的社团。例如北大猫协的简介，在 pages/about/about.wxml 文件里，会徽图片在 pages/images 里，pages/ 文案 给出了一个在图鉴后面添加其它文字的例子。
+
+另外还有一个比较重要的事情就是改猫的图片，circle 目前是在阿里云上传图片，，然后让小程序调用图片，因为小程序允许上传的文件大小很小。需要修改 pages/wxml.txt 文件中的调用地址（把 "https://pku-lostangel.oss-cn-beijing.aliyuncs.com/{{catname}}.jpg"和“https://pku-lostangel.oss-cn-beijing.aliyuncs.com/{{catname}}{{item.num}}.jpg” 改成你的地址），以及 pages/index/index.wxml 文件中的地址，注意一下图片格式和命名方法。
+
+### 编辑表格
+
+填写 page 文件夹里的 Excel 表格并保存。
+
+### 运行 python
+
+运行 python 代码 `circle.py`。
+
+### 提交
