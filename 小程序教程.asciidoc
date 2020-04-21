@@ -16,11 +16,11 @@
 
 ## 安装 python3
 
-下载后安装：https://www.python.org/downloads/
+下载后安装： https://www.python.org/downloads/
 
 ## 下载模版
 
-clone 或下载：https://github.com/SCCAPKU/miniprogram
+clone 或下载： https://github.com/SCCAPKU/miniprogram
 
 ## 购买阿里云
 
