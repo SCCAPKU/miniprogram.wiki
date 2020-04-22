@@ -44,6 +44,6 @@ https://www.aliyun.com/product/oss?spm=5176.10695662.1112155.2.188e5ad3nmYcYt
 
 ## 运行 python
 
-运行 python 代码 `circle.py`。打开终端，输入 'python3' + 空格 + `circle.py` 的路径，再按回车。
+运行 python 代码 `circle.py`。打开终端，输入 `python3` + 空格 + circle.py 的路径，再按回车。
 
 ## 提交
