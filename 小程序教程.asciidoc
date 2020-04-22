@@ -22,11 +22,11 @@
 
 clone 或下载： https://github.com/SCCAPKU/miniprogram
 
-## 购买阿里云
+## 购买腾讯云或阿里云
 
 https://www.aliyun.com/product/oss?spm=5176.10695662.1112155.2.188e5ad3nmYcYt
 
-可以考虑购买 40GB /月 9 元/年 的版本。如果能找到其它免费的图床更好。
+如果流量不大的话其实还挺便宜的，当然如果有免费的稳定的服务器当然更好。
 
 ## 运行小程序
 
@@ -44,6 +44,6 @@ https://www.aliyun.com/product/oss?spm=5176.10695662.1112155.2.188e5ad3nmYcYt
 
 ## 运行 python
 
-运行 python 代码 `circle.py`。
+运行 python 代码 `circle.py`。打开终端，输入 'python3' + 空格 + `circle.py` 的路径，再按回车。
 
 ## 提交
