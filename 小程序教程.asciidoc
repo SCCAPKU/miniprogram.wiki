@@ -16,6 +16,8 @@
 
 ## 安装 python3
 
+需要运行 python 代码。
+
 下载后安装： https://www.python.org/downloads/
 
 ## 下载模版
@@ -23,6 +25,8 @@
 clone 或下载： https://github.com/SCCAPKU/miniprogram
 
 ## 购买腾讯云或阿里云
+
+需要把猫咪的图片存储到云端，然后用小程序调用，因为小程序允许上传的文件大小很小。
 
 腾讯云： https://cloud.tencent.com/product/cos
 
