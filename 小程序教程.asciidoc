@@ -32,7 +32,9 @@ clone 或下载： https://github.com/SCCAPKU/miniprogram
 
 阿里云： https://www.aliyun.com/product/oss?spm=5176.10695662.1112155.2.188e5ad3nmYcYt
 
-如果流量不大的话其实还挺便宜的，当然如果有免费的稳定的服务器当然更好。
+也可以使用小程序的云服务，据了解，如果流量不大的话免费流量够用。
+
+如果流量不大的话其实还挺便宜的，如果有免费的稳定的服务器当然更好。
 
 # 运行小程序
 
