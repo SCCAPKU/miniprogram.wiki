@@ -69,3 +69,9 @@ clone 或下载： https://github.com/SCCAPKU/miniprogram
 ## 提交
 
 在小程序开发者工具中点击提交。
+
+# 问题解答
+
+circle 会在下方链接解答大家遇到的一些问题。
+
+https://github.com/SCCAPKU/miniprogram/issues
