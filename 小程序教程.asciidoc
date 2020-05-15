@@ -2,6 +2,12 @@
 
 # 准备工作
 
+小程序视频教程： https://b23.tv/BV16i4y1t7au
+
+如要使用没有分类功能的简化版小程序，请点击 https://github.com/SCCAPKU/miniprogram/releases/download/1.0/miniprogram1.0.zip 视频教程里使用的是这个版本。
+
+如果要使用新版本，点击首页中的下载（即按照视频里的方法下载代码），新版本加入了科普等内容。
+
 ## 注册小程序账号
 
 主页： https://mp.weixin.qq.com/cgi-bin/wx?token=&lang=zh_CN
@@ -47,6 +53,8 @@ clone 或下载： https://github.com/SCCAPKU/miniprogram
 一些信息需要修改，才能符合不同的社团。例如北大猫协的简介，在 pages/about/about.wxml 文件里，会徽图片在 pages/images 里，pages/ 文案 给出了一个在图鉴后面添加其它文字的例子。
 
 另外还有一个比较重要的事情就是改猫的图片，circle 目前是在阿里云上传图片，，然后让小程序调用图片，因为小程序允许上传的文件大小很小。需要修改 pages/wxml.txt 文件中的调用地址（把 "https://pku-lostangel.oss-cn-beijing.aliyuncs.com/{{catname}}.jpg"和“https://pku-lostangel.oss-cn-beijing.aliyuncs.com/{{catname}}{{item.num}}.jpg” 改成你的地址），以及 pages/index/index.wxml 文件中的地址。
+
+科普内容在 science 文件夹中。
 
 ## 图片命名方法
 
