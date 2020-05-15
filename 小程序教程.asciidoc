@@ -83,3 +83,5 @@ clone 或下载： https://github.com/SCCAPKU/miniprogram
 circle 会在下方链接解答大家遇到的一些问题。
 
 https://github.com/SCCAPKU/miniprogram/issues
+
+也可以发邮件 circlelq@pku.edu.cn
