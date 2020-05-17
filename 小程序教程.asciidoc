@@ -28,6 +28,8 @@
 
 ## 安装 python 的两个包
 
+终端（命令行）输入下面两行
+
 +pip install xlrd+
 
 +pip install xlwt+
