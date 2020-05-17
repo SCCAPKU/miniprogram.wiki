@@ -26,6 +26,12 @@
 
 下载后安装： https://www.python.org/downloads/
 
+## 安装 python 的两个包
+
++pip install xlrd+
+
++pip install xlwt+
+
 ## 下载模版
 
 clone 或下载： https://github.com/SCCAPKU/miniprogram
