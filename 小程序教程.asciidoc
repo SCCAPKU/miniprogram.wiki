@@ -26,7 +26,7 @@
 
 下载后安装： https://www.python.org/downloads/
 
-Windows 用户主要要把 python 加入环境变量 https://baijiahao.baidu.com/s?id=1606573927720991570&wfr=spider&for=pc
+Windows 用户注意要把 python 加入环境变量 https://baijiahao.baidu.com/s?id=1606573927720991570&wfr=spider&for=pc
 
 ## 安装 python 的两个包
 
