@@ -2,7 +2,7 @@
 
 # 准备工作
 
-小程序视频教程： https://b23.tv/BV16i4y1t7au
+小程序视频教程： https://www.bilibili.com/video/BV1jk4y1B7sX
 
 如要使用没有分类功能的简化版小程序，请点击 https://github.com/SCCAPKU/miniprogram/releases/download/1.0/miniprogram1.0.zip 视频教程里使用的是这个版本。
 
